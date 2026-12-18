@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-AU"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="color-scheme" content="light">
+<title>SOFAR Support Australia</title>
+<link rel="icon" type="image/png" href="assets/db74fa8f277bafd8d0ec80df.png">
+<link rel="stylesheet" href="style.css?v=reader9">
+<script defer src="catalog.js?v=apps21"></script><script defer src="app.js?v=apps21"></script></head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="#home"><img src="assets/brand.png" alt="SOFAR" width="258" height="54"></a><a class="au" href="#home">Support Australia</a>
+<nav id="top"><a href="#library">Library</a><a href="#Wiring">Wiring diagrams</a><a href="#Video">Videos</a><a href="#Resources">Official links</a></nav>
+<span id="identity">Public</span><button id="preview" hidden>View as public</button><button id="login" hidden>Staff sign in</button><a href="https://staff.ringlochid.me/sofar-support-au/" target="_blank" rel="noopener noreferrer">Staff site</a></div></header>
+<main>
+<section id="hero" class="wrap">
+<h1>How can we help?</h1>
+<form id="search"><div class="searchline"><svg aria-hidden="true" viewBox="0 0 24 24" class="lucide-search"><path d="m21 21-4.34-4.34" />  <circle cx="11" cy="11" r="8" /></svg>
+<input id="q" type="search" maxlength="300" autocomplete="off" aria-label="Search support" placeholder="Search products or questions">
+<button id="filter" type="button" aria-expanded="false" aria-controls="advanced" aria-label="Advanced search" title="Advanced search"><svg aria-hidden="true" viewBox="0 0 24 24" class="lucide-sliders-horizontal"><path d="M10 5H3" />  <path d="M12 19H3" />  <path d="M14 3v4" />  <path d="M16 17v4" />  <path d="M21 12h-9" />  <path d="M21 19h-5" />  <path d="M21 5h-7" />  <path d="M8 10v4" />  <path d="M8 12H3" /></svg></button>
+<button class="submit" aria-label="Search"><svg aria-hidden="true" viewBox="0 0 24 24" class="lucide-arrow-right"><path d="M5 12h14" />  <path d="m12 5 7 7-7 7" /></svg></button></div>
+<div id="advanced" hidden>
+<div class="fields">
+<label>Product<select id="family"><option value="">All products</option></select></label>
+<label>Match<select id="mode"><option value="hybrid">Smart</option><option value="literal">Exact phrase</option><option value="fuzzy">Fuzzy</option><option id="regex" hidden value="regex">Regular expression</option></select></label>
+<label>Region<select id="region"><option value="">All regions</option><option>AU</option><option>INT</option><option>Global</option></select></label>
+<label>Format<select id="format"><option value="">All formats</option><option>PDF</option><option value="image">Image</option><option>Video</option><option>Answer</option></select></label>
+</div>
+<fieldset id="types"><legend>Browse by topic</legend></fieldset>
+<div id="staffFields" hidden>
+<fieldset id="kinds"><legend>Internal sources · choose up to four</legend></fieldset>
+<div class="fields">
+<label>Visibility<select id="access"><option value="">All accessible</option><option>Public</option><option>Private</option></select></label>
+<label>Sender or group<input id="sender"></label>
+<label>From<input type="date" id="from"></label>
+<label>To<input type="date" id="to"></label>
+</div>
+<small>Dates and sender narrow the returned records. Use a search term for staff sources.</small></div>
+<div class="actions"><button type="button" id="reset">Reset</button><button class="primary">Apply filters</button></div>
+</div></form>
+<div id="popular">Popular searches <button>Wi-Fi</button><button>PowerAll</button><button>808</button><button>CSIP</button></div>
+<div id="products"></div></section>
+<div id="landing">
+<section class="tint"><div class="wrap"><h2>Browse by topic</h2><div id="topics"></div></div></section>
+<section class="wrap quick"><h2>Official resources</h2><div id="quick"></div>
+<details id="resources"><summary>More official links</summary><div id="directory"></div></details></section>
+</div>
+<section id="library" class="wrap" hidden>
+<div class="tabs" id="tabs"></div><select id="categoryPicker" aria-label="Resource type" hidden></select>
+<div class="bar overview"><span id="total" aria-live="polite"></span><button id="edit">Filters</button><button id="clear">Clear all</button><button id="sort">Sort by title</button></div>
+<p id="notice" role="status" hidden></p>
+<div class="split"><div id="matches"><select id="topicChoice" aria-label="Filter by topic" hidden></select><div id="results"></div></div><div id="pane"><button id="back">‹ Results</button><article id="detail"></article></div></div>
+</section>
+</main>
+<footer><div class="wrap bar"><span>SOFAR Australia</span><a href="#library">Library</a><a href="#home">Home</a><a href="tel:1300176327">1300 176 327</a></div></footer>
+<dialog id="signin"><form id="pass"><h2>Staff sign in</h2><input name="username" autocomplete="username" value="Staff" hidden><label>Team passcode<input type="password" required id="password" autocomplete="current-password"></label><p id="error" role="alert"></p><div class="actions"><button type="button" id="cancel">Cancel</button><button class="primary">Sign in</button></div></form></dialog>
+</body></html>
