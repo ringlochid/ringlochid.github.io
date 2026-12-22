@@ -673,7 +673,7 @@ function route(){
  const t=location.hash.slice(1);
  const match=/^item-([0-9a-f]{24})(?:-(\d+))?$/.exec(t);
  if(match){
-  const r=catalog.find(item=>item.id===(match[1]==='ee3f0d861c208c62bc5dd04e'?wifiOrder[0]:match[1]));
+  const r=catalog.find(item=>item.was===match[1]||item.id===(match[1]==='ee3f0d861c208c62bc5dd04e'?wifiOrder[0]:match[1]));
   if(r){clear();$('library').hidden=false;document.body.classList.add('browsing');current=[{...r,page:Number(match[2])||undefined}];note='';render();if(isMobile())$('results').firstChild.click();return}
  }
  if(['Luke','SOP'].includes(t)){browse(({Luke:'Notes',SOP:'FAQ'})[t]);return}
